@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "339785674512",
+    "project_id": "ryannews-ccef1",
+    "storage_bucket": "ryannews-ccef1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:339785674512:android:118d8557926faca58eff95",
+        "android_client_info": {
+          "package_name": "com.example.ryan_fire"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5trAWfZ3_W9rAWRhzDLq2nsPFp6Jdnew"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
